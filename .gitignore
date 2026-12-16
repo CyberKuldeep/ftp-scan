@@ -1,17 +1,9 @@
-# Byte-compiled / cache files
 __pycache__/
 *.py[cod]
-*.pyo
+.venv/
+venv/
+.env
 *.log
-
-# Output files
-ftp_results.txt
-result.txt
-*.txt
-
-# VS Code project settings
-.vscode/
-
-# System files
 .DS_Store
-Thumbs.db
+scan-output*.json
+scan-output*.txt

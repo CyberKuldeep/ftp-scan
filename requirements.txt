@@ -1,8 +1,1 @@
-# FTP Scanner - Dependencies
-# Supports Python 3.6+
-
-# For colored terminal output
-colorama>=0.4.6
-
-# (Optional) For rich terminal output (progress bars/logs)
-# rich>=13.0.0
+# No third-party dependencies — Python 3.9+ standard library only.
